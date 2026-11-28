@@ -29,7 +29,7 @@ El sistema modela **8 sensores con ruido** (temperatura, humedad, voltaje, corri
 ## 🚀 Cómo ejecutar el proyecto
 1. Clona este repositorio:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/MauriRap1/gemelo-digital-telecom-ml.git
    ```
 2. Instala las dependencias:
    ```bash
